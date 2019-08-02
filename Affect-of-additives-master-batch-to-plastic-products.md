@@ -1,4 +1,5 @@
 Additives [master batch](https://europlas.com.vn/filler-masterbatch/) are always considered as a "companion" indispensable when creating plastic products. Because all activities in life today are influenced by plastic and imagine if there is a lack of additives **master batch**, what problems will the product encounter? To answer this question, let's find out with EuP the answer below.
+
 ![master batch](https://www.upsieutoc.com/images/2019/08/02/master-batch-123.jpg)
 ## **What are the advantages of additives master batch in the production of plastics?**
 If there is no additive [master batch](https://europlas.com.vn/filler-masterbatch/) in the plastic, the plastic will not work better because it can make the plastic product more durable, safer and more stable in color dispersion. In addition, they also help plastics to survive longer and do not cause much harm to the environment.
